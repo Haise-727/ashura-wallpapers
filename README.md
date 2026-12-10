@@ -41,4 +41,5 @@ wallfx's outline focus boxes. `restore` puts them back.
 ## Please note
 
 Most of these pictures are game art, fan art or Steam Workshop uploads made by other
-people. This repository is private and for personal use; please don't re-upload them.
+people. They are shared here for personal, non-commercial use. All credit belongs to
+their artists and studios; please don't sell them or use them commercially.
