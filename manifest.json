@@ -715,6 +715,45 @@
     }
    },
    "sig": "c1597607e013a66050969a9218fae9367365030a"
+  },
+  "_music": {
+   "assets": [
+    "Music.zip"
+   ],
+   "files": {
+    "Music/Wallpaper music/Anime/Miku in a winter scarf.m4a": {
+     "mtime_ns": 1796907733990159634,
+     "sha256": "34d0ac5d05c3d1e58420298e3cb380181f4e25aedd54c4298727843df48d34a7",
+     "size": 726428
+    },
+    "Music/Wallpaper music/Arknights/Wisadel on the night train (Muse Dash collab).m4a": {
+     "mtime_ns": 1796907740464215606,
+     "sha256": "3dc4f8deaa8da29d12dd53056a2d9b04b6c203b77ad91240eb5d35aefbb8fd98",
+     "size": 1482897
+    },
+    "Music/Wallpaper music/Other games/ATRI by the sunken school.m4a": {
+     "mtime_ns": 1796907739423206631,
+     "sha256": "cbdb835241b24edd66e0407647f8f37f208ca8977364364c801e956700949e9b",
+     "size": 4783973
+    },
+    "Music/Wallpaper music/Other games/Erii at sunset by Tokyo Tower.m4a": {
+     "mtime_ns": 1796907736636182555,
+     "sha256": "0903a5f142e5e2e5fe313e56429112dfdcfb63787e16557197d759ea0d510822",
+     "size": 894407
+    },
+    "Music/Wallpaper music/Other games/Kei in the clubroom at sunset.m4a": {
+     "mtime_ns": 1796907738415197931,
+     "sha256": "f076ec6a583ca24625623050b9a371db6c75fd583f44ad7de6320d1022b8705a",
+     "size": 1905460
+    },
+    "Music/Wallpaper music/Other games/Lilith at the piano under a red sky.m4a": {
+     "mtime_ns": 1796907737600190891,
+     "sha256": "50691715ced1b832fd8640b98f7df9f7a98d676cb532ed60df2923660e313f42",
+     "size": 7097653
+    }
+   },
+   "root": "home",
+   "sig": "6694d91ace589610bcb17a8ffe7dc23130a7f3aa"
   }
  },
  "tag": "backup"
