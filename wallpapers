@@ -13,6 +13,9 @@ A series bigger than PART_MAX is split into several zips by whole files.
 GitHub Releases allow any total size and any amount of downloading, but each file must
 be under 2 GiB; replacing a zip does not keep the old copy around (unlike git history).
 
+The songs that wallsong links point to (files under your home folder, usually
+~/Music/Wallpaper music) are one more zip, Music.zip, and go back to the same place.
+
 manifest.json (committed in this repo) lists every file with its size and sha256, so a
 restore can check that what it unpacked is exactly what was backed up. The small files
 that belong with the wallpapers but live elsewhere (wallsong's links, wallfx's focus
@@ -70,6 +73,36 @@ def series_of(root):
     return out
 
 
+LINKS = os.path.join(WALLS, ".wallsong", "links.json")
+MUSIC = "_music"                       # series of the songs wallsong links point to
+
+
+def linked_music():
+    """Paths (relative to HOME) of the song files wallsong links point to."""
+    try:
+        with open(LINKS, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return []
+    out = set()
+    for rec in list(data.get("papers", {}).values()) + list(data.get("folders", {}).values()):
+        m = rec.get("music") or {}
+        if m.get("kind") == "file":
+            p = os.path.realpath(os.path.expanduser(m.get("path", "")))
+            if p.startswith(HOME + os.sep) and os.path.isfile(p):
+                out.add(os.path.relpath(p, HOME))
+    return sorted(out)
+
+
+def collection():
+    """{series: (root, [relative paths])}: the wallpapers, plus the linked songs."""
+    out = {s: (WALLS, files) for s, files in series_of(WALLS).items()}
+    music = linked_music()
+    if music:
+        out[MUSIC] = (HOME, music)
+    return out
+
+
 def signature(root, files):
     h = hashlib.sha1()
     for rel in files:
@@ -114,14 +147,14 @@ def load_manifest():
 
 def status(quiet=False):
     man = load_manifest()
-    now = series_of(WALLS)
-    changed = [s for s, files in now.items()
-               if man["series"].get(s, {}).get("sig") != signature(WALLS, files)]
+    now = collection()
+    changed = [s for s, (root, files) in now.items()
+               if man["series"].get(s, {}).get("sig") != signature(root, files)]
     removed = [s for s in man["series"] if s not in now]
     if not quiet:
         for s in sorted(now):
             mark = "changed" if s in changed else "ok"
-            print(f"  {mark:8} {s} ({len(now[s])} files)")
+            print(f"  {mark:8} {'Music (linked songs)' if s == MUSIC else s} ({len(now[s][1])} files)")
         for s in removed:
             print(f"  removed  {s}")
     return man, now, changed, removed
@@ -141,20 +174,21 @@ def backup():
     ensure_release(name)
     os.makedirs(WORK, exist_ok=True)
     for s in sorted(changed):
-        files = now[s]
+        root, files = now[s]
         print(f"== {s}: {len(files)} files")
-        entry = {"sig": signature(WALLS, files), "assets": [], "files": {}}
+        entry = {"sig": signature(root, files), "assets": [], "files": {},
+                 "root": "home" if root == HOME else "wallpapers"}
         for rel in files:
-            p = os.path.join(WALLS, rel)
+            p = os.path.join(root, rel)
             st = os.stat(p)
             entry["files"][rel] = {"size": st.st_size, "mtime_ns": st.st_mtime_ns, "sha256": sha256(p)}
-        parts = split(WALLS, files)
+        parts = split(root, files)
         for i, group in enumerate(parts, 1):
-            asset = asset_base(s) + (f".part{i}" if len(parts) > 1 else "") + ".zip"
+            asset = ("Music" if s == MUSIC else asset_base(s)) + (f".part{i}" if len(parts) > 1 else "") + ".zip"
             path = os.path.join(WORK, asset)
             with zipfile.ZipFile(path, "w", zipfile.ZIP_STORED, allowZip64=True) as z:
                 for rel in group:
-                    z.write(os.path.join(WALLS, rel), rel)
+                    z.write(os.path.join(root, rel), rel)
             print(f"   uploading {asset} ({os.path.getsize(path) / 1048576:.0f} MB)")
             run("gh", "release", "upload", TAG, path, "-R", name, "--clobber")
             os.remove(path)
@@ -198,14 +232,17 @@ def restore(target):
     with tempfile.TemporaryDirectory(dir=os.path.dirname(os.path.abspath(target))) as tmp:
         bad = 0
         for s, entry in sorted(man["series"].items()):
+            dest = target
+            if entry.get("root") == "home":       # the linked songs: back where the links expect them
+                dest = HOME if target == WALLS else os.path.join(target, MUSIC)
             for asset in entry["assets"]:
                 print(f"== {asset}")
                 run("gh", "release", "download", TAG, "-R", name, "-p", asset, "-D", tmp, "--clobber")
                 with zipfile.ZipFile(os.path.join(tmp, asset)) as z:
-                    z.extractall(target)
+                    z.extractall(dest)
                 os.remove(os.path.join(tmp, asset))
             for rel, info in entry["files"].items():
-                p = os.path.join(target, rel)
+                p = os.path.join(dest, rel)
                 if not os.path.exists(p) or os.path.getsize(p) != info["size"] or sha256(p) != info["sha256"]:
                     print(f"   MISMATCH {rel}")
                     bad += 1

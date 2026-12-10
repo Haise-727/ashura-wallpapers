@@ -36,7 +36,8 @@ Zips are stored, not compressed (pictures and videos are already compressed). A 
 over 1.9 GB is split into parts, since GitHub allows up to 2 GiB per release file.
 
 `extras/` holds the small files that go with the collection: wallsong's music links and
-wallfx's outline focus boxes. `restore` puts them back.
+wallfx's outline focus boxes. The songs those links point to are backed up too, as
+`Music.zip`. `restore` puts all of them back where they were.
 
 ## Please note
 
