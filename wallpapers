@@ -1,0 +1,240 @@
+#!/usr/bin/python3
+"""Back up a wallpaper folder to GitHub Releases, and restore it.
+
+  wallpapers backup     zip each series that changed and upload it to the "backup" release
+  wallpapers restore    download every zip, unpack it into the wallpaper folder, verify it
+  wallpapers status     what changed since the last backup
+
+Each series is one zip: a top-level folder (Arknights, Anime, ...) or, inside Live/,
+each sub-folder (Live/Arknights, ...). Zips are stored, not compressed: pictures and
+videos are already compressed, so deflating them saves nothing and only costs time.
+A series bigger than PART_MAX is split into several zips by whole files.
+
+GitHub Releases allow any total size and any amount of downloading, but each file must
+be under 2 GiB; replacing a zip does not keep the old copy around (unlike git history).
+
+manifest.json (committed in this repo) lists every file with its size and sha256, so a
+restore can check that what it unpacked is exactly what was backed up. The small files
+that belong with the wallpapers but live elsewhere (wallsong's links, wallfx's focus
+boxes) are copied into extras/ and put back on restore.
+"""
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import zipfile
+
+HERE = os.path.dirname(os.path.realpath(__file__))
+MANIFEST = os.path.join(HERE, "manifest.json")
+TAG = "backup"
+PART_MAX = 1900 * 1024 * 1024          # under GitHub's 2 GiB limit per release file
+HOME = os.path.expanduser("~")
+WALLS = os.environ.get("WALLPAPERS_DIR", os.path.join(HOME, "Pictures", "Wallpapers"))
+WORK = os.path.join(HOME, ".cache", "ashura-wallpapers")
+EXTRAS = {                              # repo path -> where it lives on this machine
+    "extras/wallsong-links.json": os.path.join(WALLS, ".wallsong", "links.json"),
+    "extras/wallfx-focus.json": os.path.join(HOME, ".config", "wallfx", "focus.json"),
+}
+
+
+def run(*cmd, **kw):
+    return subprocess.run(cmd, check=True, cwd=HERE, **kw)
+
+
+def repo():
+    out = subprocess.run(["gh", "repo", "view", "--json", "nameWithOwner", "-q", ".nameWithOwner"],
+                         cwd=HERE, capture_output=True, text=True, check=True)
+    return out.stdout.strip()
+
+
+def series_of(root):
+    """{series name: [relative file paths]} for the whole collection."""
+    out = {}
+    for dirpath, dirs, files in os.walk(root):
+        dirs[:] = sorted(d for d in dirs if not d.startswith("."))
+        rel_dir = os.path.relpath(dirpath, root)
+        parts = [] if rel_dir == "." else rel_dir.split(os.sep)
+        if not parts:
+            name = "_root"
+        elif parts[0] == "Live" and len(parts) > 1:
+            name = "Live/" + parts[1]
+        else:
+            name = parts[0]
+        for f in sorted(files):
+            if not f.startswith("."):
+                out.setdefault(name, []).append(os.path.join(*parts, f) if parts else f)
+    return out
+
+
+def signature(root, files):
+    h = hashlib.sha1()
+    for rel in files:
+        st = os.stat(os.path.join(root, rel))
+        h.update(f"{rel}\0{st.st_size}\0{st.st_mtime_ns}\n".encode())
+    return h.hexdigest()
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def asset_base(series):
+    return re.sub(r"[^A-Za-z0-9._-]+", "_", series.replace("/", "-"))
+
+
+def split(root, files):
+    parts, cur, size = [], [], 0
+    for rel in files:
+        s = os.path.getsize(os.path.join(root, rel))
+        if cur and size + s > PART_MAX:
+            parts.append(cur)
+            cur, size = [], 0
+        cur.append(rel)
+        size += s
+    if cur:
+        parts.append(cur)
+    return parts
+
+
+def load_manifest():
+    try:
+        with open(MANIFEST, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {"tag": TAG, "series": {}}
+
+
+def status(quiet=False):
+    man = load_manifest()
+    now = series_of(WALLS)
+    changed = [s for s, files in now.items()
+               if man["series"].get(s, {}).get("sig") != signature(WALLS, files)]
+    removed = [s for s in man["series"] if s not in now]
+    if not quiet:
+        for s in sorted(now):
+            mark = "changed" if s in changed else "ok"
+            print(f"  {mark:8} {s} ({len(now[s])} files)")
+        for s in removed:
+            print(f"  removed  {s}")
+    return man, now, changed, removed
+
+
+def ensure_release(name):
+    if subprocess.run(["gh", "release", "view", TAG, "-R", name], cwd=HERE,
+                      capture_output=True).returncode != 0:
+        run("gh", "release", "create", TAG, "-R", name, "--title", "Wallpaper backup",
+            "--notes", "One zip per series. Restore with `./wallpapers restore` from this repo, "
+                       "or download the zips and unpack them into ~/Pictures/Wallpapers.")
+
+
+def backup():
+    man, now, changed, removed = status(quiet=True)
+    name = repo()
+    ensure_release(name)
+    os.makedirs(WORK, exist_ok=True)
+    for s in sorted(changed):
+        files = now[s]
+        print(f"== {s}: {len(files)} files")
+        entry = {"sig": signature(WALLS, files), "assets": [], "files": {}}
+        for rel in files:
+            p = os.path.join(WALLS, rel)
+            st = os.stat(p)
+            entry["files"][rel] = {"size": st.st_size, "mtime_ns": st.st_mtime_ns, "sha256": sha256(p)}
+        parts = split(WALLS, files)
+        for i, group in enumerate(parts, 1):
+            asset = asset_base(s) + (f".part{i}" if len(parts) > 1 else "") + ".zip"
+            path = os.path.join(WORK, asset)
+            with zipfile.ZipFile(path, "w", zipfile.ZIP_STORED, allowZip64=True) as z:
+                for rel in group:
+                    z.write(os.path.join(WALLS, rel), rel)
+            print(f"   uploading {asset} ({os.path.getsize(path) / 1048576:.0f} MB)")
+            run("gh", "release", "upload", TAG, path, "-R", name, "--clobber")
+            os.remove(path)
+            entry["assets"].append(asset)
+        for old in man["series"].get(s, {}).get("assets", []):
+            if old not in entry["assets"]:        # it has fewer parts than before
+                run("gh", "release", "delete-asset", TAG, old, "-R", name, "-y")
+        man["series"][s] = entry
+        save(man)                                 # progress survives an interruption
+    for s in removed:
+        for old in man["series"][s].get("assets", []):
+            run("gh", "release", "delete-asset", TAG, old, "-R", name, "-y")
+        del man["series"][s]
+        print(f"== {s}: removed")
+    for dest, src in EXTRAS.items():
+        if os.path.exists(src):
+            os.makedirs(os.path.join(HERE, os.path.dirname(dest)), exist_ok=True)
+            shutil.copy2(src, os.path.join(HERE, dest))
+    save(man)
+    run("git", "add", "-A")
+    if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=HERE).returncode != 0:
+        n = sum(len(e["files"]) for e in man["series"].values())
+        run("git", "commit", "-q", "-m", f"Backup: {len(man['series'])} series, {n} files"
+            + (f" ({', '.join(sorted(changed))} updated)" if changed else ""))
+        run("git", "push", "-q")
+    print("backup up to date" if not changed and not removed else "backup done")
+
+
+def save(man):
+    tmp = MANIFEST + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(man, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+    os.replace(tmp, MANIFEST)
+
+
+def restore(target):
+    man = load_manifest()
+    name = repo()
+    os.makedirs(target, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=os.path.dirname(os.path.abspath(target))) as tmp:
+        bad = 0
+        for s, entry in sorted(man["series"].items()):
+            for asset in entry["assets"]:
+                print(f"== {asset}")
+                run("gh", "release", "download", TAG, "-R", name, "-p", asset, "-D", tmp, "--clobber")
+                with zipfile.ZipFile(os.path.join(tmp, asset)) as z:
+                    z.extractall(target)
+                os.remove(os.path.join(tmp, asset))
+            for rel, info in entry["files"].items():
+                p = os.path.join(target, rel)
+                if not os.path.exists(p) or os.path.getsize(p) != info["size"] or sha256(p) != info["sha256"]:
+                    print(f"   MISMATCH {rel}")
+                    bad += 1
+                elif "mtime_ns" in info:            # zips keep 2 s times: put the exact one back,
+                    os.utime(p, ns=(info["mtime_ns"], info["mtime_ns"]))  # so nothing looks changed
+    for src, dest in EXTRAS.items():
+        here = os.path.join(HERE, src)
+        if os.path.exists(here) and target == WALLS:
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copy2(here, dest)
+    n = sum(len(e["files"]) for e in man["series"].values())
+    print(f"restored {n} files into {target}" + (f", {bad} did not match" if bad else ", all verified"))
+    return 1 if bad else 0
+
+
+def main(argv):
+    cmd = argv[0] if argv else "status"
+    if cmd == "backup":
+        backup()
+    elif cmd == "restore":
+        to = argv[argv.index("--to") + 1] if "--to" in argv else WALLS
+        return restore(os.path.expanduser(to))
+    elif cmd == "status":
+        status()
+    else:
+        print(__doc__)
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
