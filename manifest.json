@@ -1,0 +1,721 @@
+{
+ "series": {
+  "Anime": {
+   "assets": [
+    "Anime.zip"
+   ],
+   "files": {
+    "Anime/Eighty-Six squad under the sky.jpg": {
+     "mtime_ns": 1796841424576220169,
+     "sha256": "dc0c2af66ba5bb56df41d0523564598aceb12d01ddcc7015c8acb73779329d26",
+     "size": 2152261
+    },
+    "Anime/Eren Yeager glaring.jpg": {
+     "mtime_ns": 1796832718000697331,
+     "sha256": "d07ed48a817e879a87d0902691846f9f07f9a35db56e2c80e0c1d64280c25c2b",
+     "size": 3443788
+    },
+    "Anime/Giyu in cold.jpg": {
+     "mtime_ns": 1796827928520061404,
+     "sha256": "552b2a4bbe1f51249e55c5ff1b4ceb10a4ba7558b8ff97675bd99610ffdc6683",
+     "size": 2031549
+    },
+    "Anime/Hatsune Miku in blueprint lines.jpg": {
+     "mtime_ns": 1796831627059033416,
+     "sha256": "f42009e22c12f9d9f0344d551d616afc4bb0cf1cc14e01d1a86ac2b34d412c78",
+     "size": 1534536
+    },
+    "Anime/Hatsune Miku playing a winged piano.jpg": {
+     "mtime_ns": 1796831999708810501,
+     "sha256": "89e6b3ef421929e6d1411530ce346f4239112d627af92aaaf2049ccabcfc4936",
+     "size": 2212141
+    },
+    "Anime/Kaneki in his mask.png": {
+     "mtime_ns": 1796844668894478136,
+     "sha256": "52a95570ba5bc150d19ba94574b7132d5f6ca2f02d7ffe2fb63b37c1f9975386",
+     "size": 8653125
+    },
+    "Anime/Kimi no Name.jpg": {
+     "mtime_ns": 1796831916632780740,
+     "sha256": "166c790e7e5dfa5c0aaaf572ea8c5590a38a29c677839d7eb89cbc67bc19843b",
+     "size": 2656677
+    },
+    "Anime/Kirito and Asuna lying together.jpg": {
+     "mtime_ns": 1796831746963702083,
+     "sha256": "9568c5f35c743cb6c96af9fb75f7e1f6e2085dd06112f70513fbc65d749c1784",
+     "size": 2402829
+    },
+    "Anime/Luffy Gear 5 grinning.jpg": {
+     "mtime_ns": 1796832310173353354,
+     "sha256": "f6d7f7259aa36a3662d263d86489300cff0de4cb68669ec5867a59f4903c1144",
+     "size": 3317234
+    },
+    "Anime/Mahoraga in ink.jpg": {
+     "mtime_ns": 1796830956815706062,
+     "sha256": "edd94c98686e7541acf812e30101facbba77b20303a4d548982b45bb281bfb76",
+     "size": 2553470
+    },
+    "Anime/Makima glaring.jpg": {
+     "mtime_ns": 1796831475178208031,
+     "sha256": "ea7813efd1c76146efe7a3d8429a14999dfad47fcfb98a69f3b4803a2abc731b",
+     "size": 1575062
+    },
+    "Anime/Rem holding an umbrella.jpg": {
+     "mtime_ns": 1796832412948641824,
+     "sha256": "a1961d97324912d0ebb581c3ee1857a8a88fdfe1406bf3a0ae89ca5348e5bc44",
+     "size": 1842698
+    },
+    "Anime/Yuji Itadori laughing with a tiger.jpg": {
+     "mtime_ns": 1796844589398999842,
+     "sha256": "b7992a49efd26b6476275160be53c980cf6b9c85e5de96d1f5b0022083f3b2a5",
+     "size": 3460303
+    }
+   },
+   "sig": "d74c201f3ab4e9d2802d2e57edd45b51aeeb91d5"
+  },
+  "Arknights": {
+   "assets": [
+    "Arknights.zip"
+   ],
+   "files": {
+    "Arknights/Amiya Longing.jpg": {
+     "mtime_ns": 1796830487891356811,
+     "sha256": "59e50fbde08667b10d19250cc03ab59fd3de184cd2db7c9afb01ed91683cce3d",
+     "size": 1410636
+    },
+    "Arknights/Amiya and friends walking under blossoms.jpg": {
+     "mtime_ns": 1796816960670304473,
+     "sha256": "1ef3b86df2b75f75c5ea80bc1c777a88cac4d1ac1f0c37895b58d5d98c220f3b",
+     "size": 1400617
+    },
+    "Arknights/Amiya at dawn.jpg": {
+     "mtime_ns": 1796871170117922302,
+     "sha256": "a6eb2137594a461d56ec9bd79723a9225f10ec4f1e95714b97194c4ca87450a7",
+     "size": 1395429
+    },
+    "Arknights/Amiya drifting in the dark.png": {
+     "mtime_ns": 1796827656261679010,
+     "sha256": "9a743061ea8bab7bca32f0bb1ebe9e45f1af0d131fe3318de55e9e266e31b54e",
+     "size": 11532188
+    },
+    "Arknights/Amiya falling through shards.jpg": {
+     "mtime_ns": 1796830309228310888,
+     "sha256": "91b9748d0c7c62ba77d15c601c0b7f63bab59faf75e4cf9c1ab5b4fe191ab66d",
+     "size": 2499654
+    },
+    "Arknights/Amiya over the collapse at sunset.jpg": {
+     "mtime_ns": 1796844582152955716,
+     "sha256": "3768880df3e7569c2e1e1028ea4cf1e0a202fb8e96a607664fbb34a7345e2abf",
+     "size": 2343130
+    },
+    "Arknights/Amiya playing the harp.jpg": {
+     "mtime_ns": 1796841121752679907,
+     "sha256": "609b8de6c30e09e128ca58f731e78b93aef61064ddfec4dfa72c5facf2a5ef7f",
+     "size": 3437040
+    },
+    "Arknights/Amiya playing violin on a train.jpg": {
+     "mtime_ns": 1796816968774732165,
+     "sha256": "a24cb6a7f37c68e87fac8902569eaf0279f31ae82f3433ad089413fc33177f8c",
+     "size": 774507
+    },
+    "Arknights/Amiya thaught by Theresa.jpg": {
+     "mtime_ns": 1796828794196291730,
+     "sha256": "52fe172816dfa1090d8e5e52533f488115df2b82cc2831f734d9f4bd8c4d44db",
+     "size": 2369644
+    },
+    "Arknights/Amiya x Theresa.jpg": {
+     "mtime_ns": 1796833348508386501,
+     "sha256": "57123b1a661cd47f5470cdf7330aca7368f4d9ffec56aa95aec36c4e40e9376c",
+     "size": 3374338
+    },
+    "Arknights/Arknights IS4.jpg": {
+     "mtime_ns": 1796889692575762152,
+     "sha256": "f881c8b75ebc5e84feecb845f536acdaad27e91d4b3371390822f2a789105599",
+     "size": 4946035
+    },
+    "Arknights/Arknights crew crossing with doves.jpg": {
+     "mtime_ns": 1796844459086190827,
+     "sha256": "1aa856e1d1190105bf7f3980bd90e0581c00b1c263b034164d42db899b6fedfa",
+     "size": 3381269
+    },
+    "Arknights/Arknights friends under a lantern tree.jpg": {
+     "mtime_ns": 1796844467903246679,
+     "sha256": "6288a8aacc16093d95c475ad942caba6bb65a74623ce42017f3309000ffaf2ec",
+     "size": 3235794
+    },
+    "Arknights/Arturia my beloved.jpg": {
+     "mtime_ns": 1796889700272804590,
+     "sha256": "898d226fd3873595fa2e5ddb9ce9771f7691e62e64c3dc1ba54f65166897a3c1",
+     "size": 4798049
+    },
+    "Arknights/Bagpipe bursts on Reed.jpg": {
+     "mtime_ns": 1796889597942236167,
+     "sha256": "beba2f9758c5d914c74fd1f664d1f7e6d0cac24d82e161da5062a4c53e268a76",
+     "size": 8802159
+    },
+    "Arknights/Binary Moon Waltz.jpg": {
+     "mtime_ns": 1796873256101970599,
+     "sha256": "c64dd71350f01842deba895ebf42bd52f77f429e177e021388b1e387f58b3e58",
+     "size": 2745982
+    },
+    "Arknights/Doc x Priestess.jpg": {
+     "mtime_ns": 1796833136494436270,
+     "sha256": "89c9f7189e3a987601c3d970f6383396ea384bf2175261acd14d4b03565b85af",
+     "size": 1697610
+    },
+    "Arknights/Executor aims at Arturia.png": {
+     "mtime_ns": 1796841667426424567,
+     "sha256": "742212c6a1579f9abf94046ed3cf69c9af54f33e4f49496996e33c2ec07aa10d",
+     "size": 8697380
+    },
+    "Arknights/Exusiai and Lemuen holding apples.jpg": {
+     "mtime_ns": 1796830700422800319,
+     "sha256": "d303a9ea17a620e75d2a3f059670c3792ee48da5eea35db582eb16057583f8a4",
+     "size": 2049805
+    },
+    "Arknights/Fiametta Flamewall.jpg": {
+     "mtime_ns": 1796833169230580790,
+     "sha256": "254f20b750006afdaa1acb59304b1752eb52e6fcdf7e9b71d1e339c746b2505b",
+     "size": 2456479
+    },
+    "Arknights/Irene Lantern.jpg": {
+     "mtime_ns": 1796832512673958320,
+     "sha256": "a73c7a8628be21321fd460c00dcea02e2897c394a2dbc5327524cbec16aed588",
+     "size": 1946149
+    },
+    "Arknights/Kaschey Threatens.jpg": {
+     "mtime_ns": 1796888661082097009,
+     "sha256": "8395abc5d675e6b787adf49aefbad2ac741c950e9b67d817344a5bed57cfb186",
+     "size": 8134459
+    },
+    "Arknights/LoneTrail Ship.jpg": {
+     "mtime_ns": 1796889926475105114,
+     "sha256": "1632ecb21b32ba56b15739458775360b242bfd0dc16c01913d126d722d944999",
+     "size": 5087948
+    },
+    "Arknights/LoneTrailAsleep.jpg": {
+     "mtime_ns": 1796833665390853058,
+     "sha256": "7363c5a9de4043806658fe481c26013b85ee205281e8480b3710b316a325fc1d",
+     "size": 4111744
+    },
+    "Arknights/Mizuki at sea.png": {
+     "mtime_ns": 1796841614993166180,
+     "sha256": "ce97a77101e3ef8a85bc7122754950b33ee54b9223eca78cf72c4a3b0438fe59",
+     "size": 10471567
+    },
+    "Arknights/Mizuki to the Sky.png": {
+     "mtime_ns": 1796841561315900804,
+     "sha256": "18c8c7977c017733fd397d37cbb9302536d9b694939abb3c4be69f5e69d01802",
+     "size": 11132385
+    },
+    "Arknights/Mostima holding her staff.jpg": {
+     "mtime_ns": 1796830992786856257,
+     "sha256": "975ee59c2634360f7e7b618cfbed0310dc7f314abbd71d30f500f5ff01b604bf",
+     "size": 2512038
+    },
+    "Arknights/Mostima smirking.jpg": {
+     "mtime_ns": 1796832690241591702,
+     "sha256": "c11677c2086902deb42672192a1f3ed7fb59593fdb6b30ad01c8aff502861b55",
+     "size": 2106234
+    },
+    "Arknights/Patriot daughter.jpg": {
+     "mtime_ns": 1796871170206922665,
+     "sha256": "817a2ae1390374afcfde3bfdd18a6dfe1afbedf411e89aea0ace4166220b4f69",
+     "size": 1813790
+    },
+    "Arknights/Penguin Logistics on a grey shore.jpg": {
+     "mtime_ns": 1796833705267040296,
+     "sha256": "3f7b4c723eed9858d5bb272033869fd8195a11d65f8c2a236a0951aadbaa8b0a",
+     "size": 1338784
+    },
+    "Arknights/Platinum vs Kaziemierz knight.png": {
+     "mtime_ns": 1796841176241961324,
+     "sha256": "da6fe31a19d06bcbc89553e785852f4cba7ed31c303d68a0988353198eae1ef2",
+     "size": 9605293
+    },
+    "Arknights/Priestess at space.jpg": {
+     "mtime_ns": 1796830727730880475,
+     "sha256": "9b96486a104b890cb76a06a4267c01b6d100e77eaa2149ae3b92b19fdd703b1b",
+     "size": 2168634
+    },
+    "Arknights/Surtr Divine.jpeg": {
+     "mtime_ns": 1740619421897137100,
+     "sha256": "e00421fb8446a11f6b8efc4c98f11afdb4fd6c3bdbd459ede191724e46f5477c",
+     "size": 1513208
+    },
+    "Arknights/Surtr leaning in chains.jpg": {
+     "mtime_ns": 1796844483125342695,
+     "sha256": "963d2bed409d66ce5b28c2f2bece79a887c208ea061a82322764113dae7bf4c1",
+     "size": 1895870
+    },
+    "Arknights/Surtr with her sword at sunset.jpg": {
+     "mtime_ns": 1796844475062291900,
+     "sha256": "90fee14e1e4f8d9ffae9f402ff715cbdfd0d7f8c10081648f4e7da320b8effb1",
+     "size": 1790415
+    },
+    "Arknights/Talulah Angry.jpg": {
+     "mtime_ns": 1796890141195818925,
+     "sha256": "b54ead567a136de1c52ae46492e6bb98e0d9623e1d076d1a1dfdeb6845408cd3",
+     "size": 2047050
+    },
+    "Arknights/Theresa stride.jpg": {
+     "mtime_ns": 1796890367077161527,
+     "sha256": "54b5358c778afdb4e45a845ae683507bb3b96d3d9a00d4fb2fbd7d96abe3b788",
+     "size": 2684070
+    },
+    "Arknights/W among shattered glass.jpg": {
+     "mtime_ns": 1796890688019019382,
+     "sha256": "55ac2dc25daf6080076f3c11d592c0320ef0133efb8de281955c3fd6bb9e6573",
+     "size": 4382824
+    }
+   },
+   "sig": "51f5c374548674e4ad0cf0a0232e66a7953bbd02"
+  },
+  "Genshin Impact": {
+   "assets": [
+    "Genshin_Impact.zip"
+   ],
+   "files": {
+    "Genshin Impact/Ayaka Katana.jpg": {
+     "mtime_ns": 1796832599507258194,
+     "sha256": "a18134f6aa5fbc9073f1c1c79bdfc704809f781fe24d04d6a3653b79935f4224",
+     "size": 1834420
+    },
+    "Genshin Impact/Columbina Hyposelenia.jpg": {
+     "mtime_ns": 1796885896432795808,
+     "sha256": "2631fabf68903820c017a980a0bd42d93e3ceae047d3deff546b677912f9db01",
+     "size": 850725
+    },
+    "Genshin Impact/Columbina caught on camera.jpg": {
+     "mtime_ns": 1796830275769345719,
+     "sha256": "b0cf2d7d52985a9525125962da9870103d26ef799f9557c5703099a9ddb8e85e",
+     "size": 2346435
+    },
+    "Genshin Impact/Furina and HuTao in a phone.jpg": {
+     "mtime_ns": 1796885463961110365,
+     "sha256": "6bc6d43016e3093105cf0147a28c28855269a4dea5a5ef7b0651c5f97fc852c8",
+     "size": 427742
+    },
+    "Genshin Impact/HuTao Snow.jpg": {
+     "mtime_ns": 1796847243895577874,
+     "sha256": "3e23914be93fde692eeee59865755f54a5ea161c2daaef62733b5d156158b059",
+     "size": 2069609
+    },
+    "Genshin Impact/HuTao at Home.jpeg": {
+     "mtime_ns": 1796847420203774471,
+     "sha256": "756fdd00e45082bc649f1d794a813e9e2ff7a314842dc5d2618eeb93b4a58c65",
+     "size": 5551537
+    },
+    "Genshin Impact/RaidenEi.jpg": {
+     "mtime_ns": 1796833317513245673,
+     "sha256": "bc160125aa5047b80e292c31d56ec661b4d892e6ed9992bdbcbf519f081295d5",
+     "size": 1735554
+    }
+   },
+   "sig": "703ec4d62e9177ae7426a7aef654368fa2feba3c"
+  },
+  "Live/Anime": {
+   "assets": [
+    "Live-Anime.zip"
+   ],
+   "files": {
+    "Live/Anime/Elaina among yellow flowers.mp4": {
+     "mtime_ns": 1796907733698157100,
+     "sha256": "3769c307e3eee0d05495600b84ac1a98af625d45eccbbd648d92dbac8a91937f",
+     "size": 44914730
+    },
+    "Live/Anime/Madoka in pink starlight.mp4": {
+     "mtime_ns": 1796894517035761936,
+     "sha256": "5b759b874db5c2bd6d368c112b9d53d5d82eba59758111dedfffaf6d65f26119",
+     "size": 22724534
+    },
+    "Live/Anime/Miku in a winter scarf.mp4": {
+     "mtime_ns": 1796907734124160796,
+     "sha256": "1b07d7942fc2b9a4c26fbf4c27453c91ade6982322344f54d37a407482ac9d51",
+     "size": 137867809
+    }
+   },
+   "sig": "db955c4f63fce1ec7d38d42cc35d2f198fa17d15"
+  },
+  "Live/Arknights": {
+   "assets": [
+    "Live-Arknights.zip"
+   ],
+   "files": {
+    "Live/Arknights/Amiya and friends at the anniversary cafe.mp4": {
+     "mtime_ns": 1796907740192213262,
+     "sha256": "f9442092a4bf6938410c00efc395cff927cfcc50b615f81a997861fded036982",
+     "size": 133408094
+    },
+    "Live/Arknights/Skadi on the grey shore.mp4": {
+     "mtime_ns": 1796894233013175044,
+     "sha256": "f06ab69fec503204d81cef28686e22a638cc9e99e39d7515ae8eef32c48c56ed",
+     "size": 17477108
+    },
+    "Live/Arknights/Wisadel on the night train (Muse Dash collab).mp4": {
+     "mtime_ns": 1796907740629217028,
+     "sha256": "d253c0b41d4b8d76550a252b6cf6fb76fdb74066d7e02e82e489edb878bc914a",
+     "size": 278683895
+    }
+   },
+   "sig": "da0adee387655d74173c43d20024117307c4bdbe"
+  },
+  "Live/Genshin Impact": {
+   "assets": [
+    "Live-Genshin_Impact.zip"
+   ],
+   "files": {
+    "Live/Genshin Impact/Columbina above the city.mp4": {
+     "mtime_ns": 1796907735111169353,
+     "sha256": "1298558e14e4edb942b972f26b7ef9ee842d47695c94d8496098b154fb59c4b8",
+     "size": 78495612
+    },
+    "Live/Genshin Impact/HuTao in streetwear among plum blossoms.mp4": {
+     "mtime_ns": 1796907735298170972,
+     "sha256": "2102aafbc033df96dd514a6a5d6b57b3e29ef2ac08ac7c990376e840876aaac8",
+     "size": 18088588
+    },
+    "Live/Genshin Impact/Nilou dancing among giant leaves.mp4": {
+     "mtime_ns": 1796894142508665578,
+     "sha256": "b662d3212c0e15eec444530ad4e786a04c0ce10eb4d70745ddb63cd64ab51e05",
+     "size": 73257675
+    }
+   },
+   "sig": "f6dce4669fec90b8d549c807d460e50c49a3ac59"
+  },
+  "Live/Original art": {
+   "assets": [
+    "Live-Original_art.zip"
+   ],
+   "files": {
+    "Live/Original art/Floating girl in a shattered sky.mp4": {
+     "mtime_ns": 1796906843722566523,
+     "sha256": "a2483e58d9593bf76a2698760f896d5dd6208bca520effc61b81fc6a7a554706",
+     "size": 80618388
+    },
+    "Live/Original art/Girl among garden flowers.mp4": {
+     "mtime_ns": 1796907735605173632,
+     "sha256": "ad3e612f4a39bde1fc401dfc4e25f0036bf7ee5b74c335de1c49995db934187f",
+     "size": 163708828
+    },
+    "Live/Original art/Girl under a tree with geese.mp4": {
+     "mtime_ns": 1796907736085177788,
+     "sha256": "3eb8fd9c3c29917e10d0d2adebe4c560423a8290b475872bd8ecb08b50d9b578",
+     "size": 8591489
+    },
+    "Live/Original art/Lemon girl under the lemon tree.mp4": {
+     "mtime_ns": 1796894535002861852,
+     "sha256": "e5c9fbf32837cb75b17acaefe653adeb70ec4c275539711d187585cd28ba7b40",
+     "size": 60143809
+    },
+    "Live/Original art/low res/Floating girl in a shattered sky.mp4": {
+     "mtime_ns": 1796894815990419471,
+     "sha256": "f82299adf40387b0dc36c8c74b5f37389992da2d0123d5cd1150236e2a34b278",
+     "size": 96423834
+    }
+   },
+   "sig": "a393cc4648162b248f9f98129ea8c3c89f57519c"
+  },
+  "Live/Other games": {
+   "assets": [
+    "Live-Other_games.zip"
+   ],
+   "files": {
+    "Live/Other games/ATRI by the sunken school.mp4": {
+     "mtime_ns": 1796907739660208675,
+     "sha256": "97ff1baea9921a1fe13934f7cbf99ecd8c36c65d2b852579943082dff92e1cee",
+     "size": 150257170
+    },
+    "Live/Other games/Aether Gazer Skadi by candlelight.mp4": {
+     "mtime_ns": 1796894792620290219,
+     "sha256": "2a5001f6619cebdbb09c1f7af53ae4d8f715059e4a9c4d5e7a6142b43b49ffb8",
+     "size": 10434253
+    },
+    "Live/Other games/Carlotta in roses and ribbons.mp4": {
+     "mtime_ns": 1796894384883025482,
+     "sha256": "b96efecbeffa313fbb5b2af846c48fe1f6a4f24176947c0ec983bb90dca99868",
+     "size": 30348242
+    },
+    "Live/Other games/Carlotta lounging in the parlour.mp4": {
+     "mtime_ns": 1796907738138195539,
+     "sha256": "7db8d437122c9199dd3f35f41febb9450e1b6bfb42442bbfef4c0684a6d3f2e2",
+     "size": 11164368
+    },
+    "Live/Other games/Chisa sketch.mp4": {
+     "mtime_ns": 1796894776776202565,
+     "sha256": "374468c797d0e37c1723aa3aa9eca11052bca68414b19674082c4aa52eb60b13",
+     "size": 27521676
+    },
+    "Live/Other games/Erii at sunset by Tokyo Tower.mp4": {
+     "mtime_ns": 1796907736918184995,
+     "sha256": "9ffee14bdb1df1eb69b0a803e405c3777ad354eda355a771bc6d6cbe3a31a05c",
+     "size": 335322124
+    },
+    "Live/Other games/Fire Keeper in light rays.mp4": {
+     "mtime_ns": 1796847629669151174,
+     "sha256": "a328ae7de0627333b2d81e9c7ed9a0527b1fc50c5ffcae5663683a216a350b5d",
+     "size": 19012532
+    },
+    "Live/Other games/Jinhsi in the hall of light.mp4": {
+     "mtime_ns": 1796907738869201851,
+     "sha256": "36c664b5c7a3c418b84ed46c62122a204422b7855ef7e5eacdadcd295c0a086f",
+     "size": 10968447
+    },
+    "Live/Other games/Kei in the clubroom at sunset.mp4": {
+     "mtime_ns": 1796907738540199011,
+     "sha256": "4c657b4debac8530c506f9280c424dd42ade366036249c0484117b5fcba21f3a",
+     "size": 153620692
+    },
+    "Live/Other games/Kyaru splashing in summer.mp4": {
+     "mtime_ns": 1796907737036186016,
+     "sha256": "ccf2b94ee00bcfbb361ae3d8cb1cf8ae19a3f2f47d7f68c93a9a0ac4b03e1113",
+     "size": 19962673
+    },
+    "Live/Other games/Lilith at the piano under a red sky.mp4": {
+     "mtime_ns": 1796907737848193034,
+     "sha256": "de3c372e295f611592f83afb2abc1f91ee438160321ca4fa49bdbaa83154e22c",
+     "size": 242491785
+    },
+    "Live/Other games/Tori in her hoodie at the laptop.mp4": {
+     "mtime_ns": 1796907739805209926,
+     "sha256": "d4c23cf4eab4d1dfac9958101a377f84492b541e097db9a5bc8763b4ae8d6300",
+     "size": 82592792
+    },
+    "Live/Other games/low res/Kyaru splashing in summer.mp4": {
+     "mtime_ns": 1796893770055537281,
+     "sha256": "adcde291b6bff484b5c2a77ef9288e9e446cdf7437f427573dbcb92d939142f3",
+     "size": 8610419
+    },
+    "Live/Other games/low res/Tori in her hoodie at the laptop.mp4": {
+     "mtime_ns": 1796894510241724142,
+     "sha256": "3b7175e260ddf2050a78dc729f737419d6dea8c756837591323eb1b1ef9a3068",
+     "size": 23089663
+    }
+   },
+   "sig": "9167babef45020f3c40c2aa3b138dd54a325b536"
+  },
+  "Live/Punishing Gray Raven": {
+   "assets": [
+    "Live-Punishing_Gray_Raven.zip"
+   ],
+   "files": {
+    "Live/Punishing Gray Raven/Alpha on her bike.mp4": {
+     "mtime_ns": 1796847816377349964,
+     "sha256": "ae84e58377041786ff664870cb4ed73d6ffaa99c0a336f538fb11ceaaa65e60e",
+     "size": 13604490
+    },
+    "Live/Punishing Gray Raven/Liv in crystal blue.mp4": {
+     "mtime_ns": 1796847954704226001,
+     "sha256": "d2f4dc68779879a17f076baeaed55bf9fa25695b5f167e95d454a8cf4da072de",
+     "size": 27510283
+    },
+    "Live/Punishing Gray Raven/Lucia Pyroath.mp4": {
+     "mtime_ns": 1796848031246707361,
+     "sha256": "47b43dfab516584d36ae67e70d314830af4e0d188111a34c5de8e041b227a116",
+     "size": 13925013
+    },
+    "Live/Punishing Gray Raven/Lucia Twilight Tempest.mp4": {
+     "mtime_ns": 1796845459244884490,
+     "sha256": "6ea188f6758833dea004336b8805ab893d1c2c878c483a39c1fc4a7ee6e52c01",
+     "size": 7568397
+    },
+    "Live/Punishing Gray Raven/Luna Oblivion.mp4": {
+     "mtime_ns": 1796894372289955146,
+     "sha256": "062170fc22a574fe72c224af44fd1238e386f60d2a2106216f11e8d23fc9095a",
+     "size": 44026151
+    },
+    "Live/Punishing Gray Raven/No 21 observing.mp4": {
+     "mtime_ns": 1796848233242167458,
+     "sha256": "9305468cb06d656c9107f9bce8d4237a6f173fcf35aaf2fff17260081c224cb6",
+     "size": 43008832
+    },
+    "Live/Punishing Gray Raven/Return to Polar Night.mp4": {
+     "mtime_ns": 1796847746648904764,
+     "sha256": "1293ab9aa73ae83b251a0a72590e370bd8be782a049a5de72cdeaf0efd8c5a6e",
+     "size": 14524257
+    },
+    "Live/Punishing Gray Raven/Selena Garden Elegy.mp4": {
+     "mtime_ns": 1796845317929125347,
+     "sha256": "ad036b2897d3ef721786f917535a935dafa9d49da0cd7e47fd50826d7c851437",
+     "size": 23749695
+    },
+    "Live/Punishing Gray Raven/Selena Pianissimo under the stars.mp4": {
+     "mtime_ns": 1796907740990220138,
+     "sha256": "d1c7c5947df43b7c5c179baca4114375c3beaa57b3857cca667a47daa6d30549",
+     "size": 90294170
+    },
+    "Live/Punishing Gray Raven/Silver haired girl in prismatic light.mp4": {
+     "mtime_ns": 1796848309528845604,
+     "sha256": "72ab3b6c47757f1a89229fc076cfa34d17f1013d83b41a235d67118078e4549c",
+     "size": 17501689
+    },
+    "Live/Punishing Gray Raven/Sleeping among water lilies.mp4": {
+     "mtime_ns": 1796894549181940671,
+     "sha256": "ae140b0ad878fcd2ec13d71765802298d06b749896ac5726ae945d5971f8dc86",
+     "size": 11373311
+    },
+    "Live/Punishing Gray Raven/Teddy Decryptor.mp4": {
+     "mtime_ns": 1796845182239388425,
+     "sha256": "366d3758d77f671d583f07bd0dc66babb18fa5ab745399733f34261010423059",
+     "size": 5109157
+    },
+    "Live/Punishing Gray Raven/Teddy cute.mp4": {
+     "mtime_ns": 1796848371108651066,
+     "sha256": "ce4186fdb8cbbd9d7a5163da956c12a40ac249001ff80c3121c431a61b6fd482",
+     "size": 13862960
+    }
+   },
+   "sig": "22affb57cee5cda785e1bceb41e0b4a65f939447"
+  },
+  "Original art": {
+   "assets": [
+    "Original_art.zip"
+   ],
+   "files": {
+    "Original art/Big eyed girl in paint splashes.jpg": {
+     "mtime_ns": 1796832045597851487,
+     "sha256": "6dcd5ad1d0d99f3b5bda60e93b67b878b1bf15c5cf6fc2193d2b0f4fd742eca8",
+     "size": 3005155
+    },
+    "Original art/Girl choking hersel.jpg": {
+     "mtime_ns": 1796871170032921956,
+     "sha256": "ddfe51bdba7747ef7454e515e1b1c8dc6e9422118b0af484ca651fef3e4f81b1",
+     "size": 1183345
+    },
+    "Original art/Girl facing a giant winged angel.jpg": {
+     "mtime_ns": 1796814475983455930,
+     "sha256": "106599ca5d126aaaf34cf5b6e6d15583ead802bc7a33cc90671487a534a644e6",
+     "size": 5549292
+    },
+    "Original art/Girl in a red scarf filming the snowy night.png": {
+     "mtime_ns": 1796842024435170653,
+     "sha256": "edc83488ed7c988025cafb1e59db4341f998dc57e85f0209769eebf9d3f64176",
+     "size": 8240477
+    },
+    "Original art/Girl in pink and blue wind.jpg": {
+     "mtime_ns": 1796831723790571862,
+     "sha256": "445aabf67db674dff356676387deb013d3cc58b7a51ac0f872373d0810ce9b5a",
+     "size": 1345702
+    },
+    "Original art/Girl meeting a white dragon.jpg": {
+     "mtime_ns": 1796833289312118052,
+     "sha256": "b2035ac331a6144609103575cceae4a2ec5d153cb0701069dfc70690c2e8c66d",
+     "size": 1601969
+    },
+    "Original art/Ink sketch of a girl in profile.png": {
+     "mtime_ns": 1796845067695758509,
+     "sha256": "bd8a33cce364d63ccf4b82e90569d87e9e5cf5ce648009dcb23128303608b4db",
+     "size": 3627903
+    },
+    "Original art/Knight resting in a poppy field.jpg": {
+     "mtime_ns": 1796831821155828475,
+     "sha256": "031cb58706b81bba7fc92a82d9bd26d1873f015de2e15719304e1e1480c6fe01",
+     "size": 3219259
+    },
+    "Original art/Pink haired girl lying in blue flowers.jpg": {
+     "mtime_ns": 1796832740796785222,
+     "sha256": "a4b36940f2949a488cbd7c8daaa2985243f162b7825e1ac3a5427bda925baca5",
+     "size": 2164313
+    },
+    "Original art/Polaris EP.jpg": {
+     "mtime_ns": 1796831083461254396,
+     "sha256": "df94eeef3ecb97c446168819b7982183c0be34b7261bd9e4b6ff51eeb3bf4d83",
+     "size": 3278992
+    },
+    "Original art/Samurai drawing his sword.png": {
+     "mtime_ns": 1796827762407227278,
+     "sha256": "4c05aa5e1187294bbdf655e421230b1c9c429ae7d1a490ce9ec2b7ad8fc6b23d",
+     "size": 9655918
+    },
+    "Original art/Schoolgirl pointing at the sky.jpg": {
+     "mtime_ns": 1796832936107574560,
+     "sha256": "4e8b67ad39e46a1880e56ee5191796ced510360426a07a2df43adabe1b7ca318",
+     "size": 1405059
+    },
+    "Original art/White haired girl framing with her fingers.jpg": {
+     "mtime_ns": 1796833213344776925,
+     "sha256": "aae32d5177587abf277d289cd8b058f1f53a585a5672f5143325415c0b030b8f",
+     "size": 1591720
+    },
+    "Original art/White haired girl in a collage of windows.jpg": {
+     "mtime_ns": 1796871170291923011,
+     "sha256": "9f6c413f5d634461f7f5d3542e05c82689ee00c4a7f246a99ae30b13f7e60cce",
+     "size": 2258147
+    }
+   },
+   "sig": "5d08bcb4443228fda43a1a092b36750c7ad60e21"
+  },
+  "Other games": {
+   "assets": [
+    "Other_games.zip"
+   ],
+   "files": {
+    "Other games/2B with her sword.jpg": {
+     "mtime_ns": 1796832889720381831,
+     "sha256": "aa0fd73d6f40e49a5aebf47a76a7d53b7b6ad6f52239c681a13991cfda10a07d",
+     "size": 2247036
+    },
+    "Other games/Dark knight gripping his greatsword.jpg": {
+     "mtime_ns": 1796832236003173627,
+     "sha256": "383af7cb4407ac82e8a6afe28d23969fa56adc4b047971a26a26e1956e0a14a1",
+     "size": 1698580
+    },
+    "Other games/best tacet field fr.jpg": {
+     "mtime_ns": 1796847373325460260,
+     "sha256": "9cee4044a49f043f1b20d839605c80c2f574f829e0d8bc8110cbd603d580720e",
+     "size": 2121753
+    }
+   },
+   "sig": "f2449718203455fef94b6983414659cf2600c516"
+  },
+  "Punishing Gray Raven": {
+   "assets": [
+    "Punishing_Gray_Raven.zip"
+   ],
+   "files": {
+    "Punishing Gray Raven/Alisa grave visit.png": {
+     "mtime_ns": 1796844646632345219,
+     "sha256": "a08a852f8029a83841401015f8f9abd3340b01c386816266dc1f983dd4dac34d",
+     "size": 38062489
+    },
+    "Punishing Gray Raven/Alpha Motivated.jpg": {
+     "mtime_ns": 1796831595918862024,
+     "sha256": "0aaf645f0fade49061eec01764fb4129480fd02b18242f2de56868a76235b08c",
+     "size": 2353184
+    },
+    "Punishing Gray Raven/Captain between fire and waves.jpg": {
+     "mtime_ns": 1796847403908665541,
+     "sha256": "56260753ec2acf137bbf5928f43a0fe88ff1cd1139b6b91f084e28ada2393c9a",
+     "size": 2763677
+    },
+    "Punishing Gray Raven/Captain in white on stormy waves.jpg": {
+     "mtime_ns": 1796847395778611079,
+     "sha256": "ba12cce1d392117618b484b5b24a5aa1717badfe9d2f2bafc5bca0692b5ee68e",
+     "size": 2418187
+    },
+    "Punishing Gray Raven/Four friends laughing together.png": {
+     "mtime_ns": 1796844533357656065,
+     "sha256": "9b93805a5acfab68379e9180b8460af43b797ca6f9015082217417c1b2792adb",
+     "size": 9542385
+    },
+    "Punishing Gray Raven/Punishing x Date A Live crossover pair.png": {
+     "mtime_ns": 1796844660174426164,
+     "sha256": "adb2d45554f8bee6384e937b6e4d7d248d669b246b7d7660d391150d31bda659",
+     "size": 10161697
+    },
+    "Punishing Gray Raven/Vera x No 21.jpg": {
+     "mtime_ns": 1796844549867757955,
+     "sha256": "07ec7448567d722dcb64ba6ae127093cea835a3d96856865ac4c6f6b4bafb0f8",
+     "size": 5687969
+    },
+    "Punishing Gray Raven/White haired construct in the rain with crows.png": {
+     "mtime_ns": 1796847388127559755,
+     "sha256": "f7ccf3ddd7ac870e68d966bb3ce131d599c6300913c6b5eab10a4c49ff50e03c",
+     "size": 9983155
+    }
+   },
+   "sig": "c1597607e013a66050969a9218fae9367365030a"
+  }
+ },
+ "tag": "backup"
+}

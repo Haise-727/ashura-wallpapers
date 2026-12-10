@@ -1,0 +1,84 @@
+{
+ "folders": {},
+ "papers": {
+  "485c3262efee13fe": {
+   "added": "2026-12-10T18:32:20",
+   "lufs": -7.7,
+   "music": {
+    "kind": "file",
+    "path": "~/Music/Wallpaper music/Arknights/Wisadel on the night train (Muse Dash collab).m4a"
+   },
+   "name": "Wisadel on the night train (Muse Dash collab).mp4",
+   "path": "Live/Arknights/Wisadel on the night train (Muse Dash collab).mp4",
+   "peak": 1.0,
+   "start": 0.0,
+   "volume": 1.0
+  },
+  "53b1cce6112aa96c": {
+   "added": "2026-12-10T18:32:17",
+   "lufs": -22.8,
+   "music": {
+    "kind": "file",
+    "path": "~/Music/Wallpaper music/Other games/Lilith at the piano under a red sky.m4a"
+   },
+   "name": "Lilith at the piano under a red sky.mp4",
+   "path": "Live/Other games/Lilith at the piano under a red sky.mp4",
+   "peak": -10.1,
+   "start": 0.0,
+   "volume": 1.0
+  },
+  "64f93625fd41db50": {
+   "added": "2026-12-10T18:32:14",
+   "lufs": -34.5,
+   "music": {
+    "kind": "file",
+    "path": "~/Music/Wallpaper music/Anime/Miku in a winter scarf.m4a"
+   },
+   "name": "Miku in a winter scarf.mp4",
+   "path": "Live/Anime/Miku in a winter scarf.mp4",
+   "peak": -19.2,
+   "start": 0.0,
+   "volume": 1.0
+  },
+  "c1da7e4c2594ee62": {
+   "added": "2026-12-10T18:32:19",
+   "lufs": -13.7,
+   "music": {
+    "kind": "file",
+    "path": "~/Music/Wallpaper music/Other games/ATRI by the sunken school.m4a"
+   },
+   "name": "ATRI by the sunken school.mp4",
+   "path": "Live/Other games/ATRI by the sunken school.mp4",
+   "peak": 0.0,
+   "start": 0.0,
+   "volume": 1.0
+  },
+  "f31628991fd5e32a": {
+   "added": "2026-12-10T18:32:18",
+   "lufs": -13.1,
+   "music": {
+    "kind": "file",
+    "path": "~/Music/Wallpaper music/Other games/Kei in the clubroom at sunset.m4a"
+   },
+   "name": "Kei in the clubroom at sunset.mp4",
+   "path": "Live/Other games/Kei in the clubroom at sunset.mp4",
+   "peak": -0.5,
+   "start": 0.0,
+   "volume": 1.0
+  },
+  "f3bfa3a5d24926c4": {
+   "added": "2026-12-10T18:32:16",
+   "lufs": -20.1,
+   "music": {
+    "kind": "file",
+    "path": "~/Music/Wallpaper music/Other games/Erii at sunset by Tokyo Tower.m4a"
+   },
+   "name": "Erii at sunset by Tokyo Tower.mp4",
+   "path": "Live/Other games/Erii at sunset by Tokyo Tower.mp4",
+   "peak": -4.4,
+   "start": 0.0,
+   "volume": 1.0
+  }
+ },
+ "version": 1
+}
