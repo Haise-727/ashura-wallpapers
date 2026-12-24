@@ -369,6 +369,11 @@
      "sha256": "1298558e14e4edb942b972f26b7ef9ee842d47695c94d8496098b154fb59c4b8",
      "size": 78495612
     },
+    "Live/Genshin Impact/Hu Tao in streetwear among plum blossoms.sus.mp4": {
+     "mtime_ns": 1796907735298170972,
+     "sha256": "2102aafbc033df96dd514a6a5d6b57b3e29ef2ac08ac7c990376e840876aaac8",
+     "size": 18088588
+    },
     "Live/Genshin Impact/Nilou dancing among giant leaves.mp4": {
      "mtime_ns": 1796894142508665578,
      "sha256": "b662d3212c0e15eec444530ad4e786a04c0ce10eb4d70745ddb63cd64ab51e05",
@@ -376,7 +381,7 @@
     }
    },
    "root": "wallpapers",
-   "sig": "b1cdadc64529deb49a490806b755f7ac37a7effd"
+   "sig": "f11c3c66db53b2e1be0f926df4360d9c793691e5"
   },
   "Live/Original art": {
    "assets": [
@@ -716,20 +721,6 @@
    },
    "root": "wallpapers",
    "sig": "2781fe21b3fdb0b93400b8303c113c4a9900352d"
-  },
-  "Suggestive": {
-   "assets": [
-    "Suggestive.zip"
-   ],
-   "files": {
-    "Live/Suggestive/Hu Tao in streetwear among plum blossoms.sus.mp4": {
-     "mtime_ns": 1796907735298170972,
-     "sha256": "2102aafbc033df96dd514a6a5d6b57b3e29ef2ac08ac7c990376e840876aaac8",
-     "size": 18088588
-    }
-   },
-   "root": "wallpapers",
-   "sig": "ad83eba9e743ec0a9362acbd2e4e64e5f3fe6f80"
   },
   "_music": {
    "assets": [
