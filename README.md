@@ -39,6 +39,9 @@ over 1.9 GB is split into parts, since GitHub allows up to 2 GiB per release fil
 wallfx's outline focus boxes. The songs those links point to are backed up too, as
 `Music.zip`. `restore` puts all of them back where they were.
 
+Suggestive art (nothing explicit) is kept apart, in `Suggestive.zip`. Skip that
+zip if you do not want it.
+
 ## Please note
 
 Most of these pictures are game art, fan art or Steam Workshop uploads made by other
