@@ -5,11 +5,13 @@
    "added": "2026-12-10T18:32:20",
    "lufs": -7.7,
    "music": {
+    "fp": "f274dcd4585c3260",
     "kind": "file",
-    "path": "~/Music/Wallpaper music/Arknights/Wisadel on the night train (Muse Dash collab).m4a"
+    "path": "~/Music/Wallpaper music/Arknights/Wisadel on the night train (Muse Dash collab).m4a",
+    "size": 1482897
    },
-   "name": "Wisadel on the night train (Muse Dash collab).mp4",
-   "path": "Live/Arknights/Wisadel on the night train (Muse Dash collab).mp4",
+   "name": "Wisadel on the night train in a Muse Dash collab.mp4",
+   "path": "Live/Arknights/Wisadel on the night train in a Muse Dash collab.mp4",
    "peak": 1.0,
    "start": 0.0,
    "volume": 1.0
@@ -18,8 +20,10 @@
    "added": "2026-12-10T18:32:17",
    "lufs": -22.8,
    "music": {
+    "fp": "18203c22ac0e58b9",
     "kind": "file",
-    "path": "~/Music/Wallpaper music/Other games/Lilith at the piano under a red sky.m4a"
+    "path": "~/Music/Wallpaper music/Other games/Lilith at the piano under a red sky.m4a",
+    "size": 7097653
    },
    "name": "Lilith at the piano under a red sky.mp4",
    "path": "Live/Other games/Lilith at the piano under a red sky.mp4",
@@ -31,8 +35,10 @@
    "added": "2026-12-10T18:32:14",
    "lufs": -34.5,
    "music": {
+    "fp": "fe237d4c8c34a93e",
     "kind": "file",
-    "path": "~/Music/Wallpaper music/Anime/Miku in a winter scarf.m4a"
+    "path": "~/Music/Wallpaper music/Anime/Miku in a winter scarf.m4a",
+    "size": 726428
    },
    "name": "Miku in a winter scarf.mp4",
    "path": "Live/Anime/Miku in a winter scarf.mp4",
@@ -44,8 +50,10 @@
    "added": "2026-12-10T18:32:19",
    "lufs": -13.7,
    "music": {
+    "fp": "22d89319a51cc91a",
     "kind": "file",
-    "path": "~/Music/Wallpaper music/Other games/ATRI by the sunken school.m4a"
+    "path": "~/Music/Wallpaper music/Other games/ATRI by the sunken school.m4a",
+    "size": 4783973
    },
    "name": "ATRI by the sunken school.mp4",
    "path": "Live/Other games/ATRI by the sunken school.mp4",
@@ -57,8 +65,10 @@
    "added": "2026-12-10T18:32:18",
    "lufs": -13.1,
    "music": {
+    "fp": "9c8a5ba8d750f161",
     "kind": "file",
-    "path": "~/Music/Wallpaper music/Other games/Kei in the clubroom at sunset.m4a"
+    "path": "~/Music/Wallpaper music/Other games/Kei in the clubroom at sunset.m4a",
+    "size": 1905460
    },
    "name": "Kei in the clubroom at sunset.mp4",
    "path": "Live/Other games/Kei in the clubroom at sunset.mp4",
@@ -70,8 +80,10 @@
    "added": "2026-12-10T18:32:16",
    "lufs": -20.1,
    "music": {
+    "fp": "1d14bd5b99f5c804",
     "kind": "file",
-    "path": "~/Music/Wallpaper music/Other games/Erii at sunset by Tokyo Tower.m4a"
+    "path": "~/Music/Wallpaper music/Other games/Erii at sunset by Tokyo Tower.m4a",
+    "size": 894407
    },
    "name": "Erii at sunset by Tokyo Tower.mp4",
    "path": "Live/Other games/Erii at sunset by Tokyo Tower.mp4",
