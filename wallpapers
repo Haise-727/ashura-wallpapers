@@ -69,9 +69,7 @@ def series_of(root):
             name = parts[0]
         for f in sorted(files):
             if not f.startswith("."):
-                # files tagged .sus get a set of their own, so nobody gets them unasked
-                series = "Suggestive" if ".sus." in f.lower() else name
-                out.setdefault(series, []).append(os.path.join(*parts, f) if parts else f)
+                out.setdefault(name, []).append(os.path.join(*parts, f) if parts else f)
     return out
 
 

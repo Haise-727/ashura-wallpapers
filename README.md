@@ -39,8 +39,9 @@ over 1.9 GB is split into parts, since GitHub allows up to 2 GiB per release fil
 wallfx's outline focus boxes. The songs those links point to are backed up too, as
 `Music.zip`. `restore` puts all of them back where they were.
 
-Suggestive art (nothing explicit) is kept apart, in `Suggestive.zip`. Skip that
-zip if you do not want it.
+Files with `.sus.` in the name are suggestive art (nothing explicit). They sit in
+their series like the rest, so you can filter or delete them by that tag:
+`find ~/Pictures/Wallpapers -name '*.sus.*'`.
 
 ## Please note
 
