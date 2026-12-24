@@ -68,7 +68,8 @@ def series_of(root):
         else:
             name = parts[0]
         for f in sorted(files):
-            if not f.startswith("."):
+            # files tagged .sus are hidden pictures: this repo is public
+            if not f.startswith(".") and ".sus." not in f.lower():
                 out.setdefault(name, []).append(os.path.join(*parts, f) if parts else f)
     return out
 
